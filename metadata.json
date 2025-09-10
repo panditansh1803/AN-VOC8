@@ -1,0 +1,5 @@
+{
+  "name": "AN-VOC8",
+  "description": "An advanced RAG agent for law students and advocates. It provides real-time chat for case-related questions, document analysis (PDF, DOCX, TXT), legal research with multi-jurisdiction support, and a suite of professional tools for lawyers.",
+  "requestFramePermissions": []
+}
